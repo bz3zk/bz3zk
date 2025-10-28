@@ -4,4 +4,4 @@
 
 I like videogames, movies and of course writing code in exchange for food.
 
-You'll found here code related to small projects, courses and fun little things.
+You'll find here code related to small projects, courses and fun little things.
